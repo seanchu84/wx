@@ -1,0 +1,32 @@
+name: Publish Tuen Mun weather
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Fetch and validate Observatory forecast
+        run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 30 https://maps.weather.gov.hk/ocf/dat/TUN.xml -o "$RUNNER_TEMP/forecast.json"
+          jq -e '.StationCode == "TUN" and (.DailyForecast | length > 0) and (.HourlyWeatherForecast | length > 0)' "$RUNNER_TEMP/forecast.json"
+          cp "$RUNNER_TEMP/forecast.json" site/tuen-mun.json
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: publish

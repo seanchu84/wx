@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>屯門天氣白板</title><style>
+  *{box-sizing:border-box}body{margin:0;background:white;color:black;font:18px/1.35 Arial,"PingFang HK",sans-serif}main{max-width:630px;margin:auto;padding:18px 22px}header{border-bottom:3px solid;padding-bottom:9px}header span{float:right;font-size:.86em}h1{margin:9px 0 4px;font-size:1.95em;line-height:1.2}h2{font-size:1em;margin:0 0 8px;font-weight:normal}.summary{font-size:1.1em;margin:6px 0 12px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #777;text-align:left;padding:7px 0}th{font-size:.8em}td:last-child,th:last-child{text-align:right;white-space:nowrap}td:first-child{white-space:nowrap;padding-right:10px}small,footer{font-size:.78em}footer{margin:14px 0}a{color:inherit}nav a{display:inline-block;padding:6px 14px;border:1px solid;margin-right:8px}tr.now td:first-child{font-weight:bold;border-left:4px solid;padding-left:5px}@media(max-height:650px){main{padding:8px 14px}td,th{padding:4px 0}footer{margin:8px 0}} 
+button{margin-right:8px;background:#fff;color:#000;border:1px solid;padding:7px 14px;font:inherit}
+</style></head><body><main><header><b>香港天氣白板</b><span>屯門</span></header>
+<h1 id="title">今日天氣</h1><h2 id="date"></h2><p id="summary" class="summary"></p>
+<table><thead><tr><th>香港時間</th><th>預測天色</th><th>氣溫 °C</th></tr></thead><tbody id="periods"></tbody></table>
+<footer><a id="source"></a><span id="issued"></span><br><span id="status" role="status">正在讀取屯門預報…</span><noscript>請開啟瀏覽器嘅 JavaScript，再重新載入。</noscript></footer>
+<nav><button id="refresh">更新</button><a id="switch" href="?day=tomorrow">睇聽日</a></nav>
+<p id="awake"><small>常亮狀態待確認</small></p></main>
+<script>
+  (function () {
+    var note=document.getElementById("awake"), held=null, pending=false;
+    function say(value) {note.firstChild.textContent=value;}
+    function keepAwake() {
+      if (!navigator.wakeLock || !navigator.wakeLock.request) {say("此瀏覽器未提供常亮功能");return;}
+      if (document.hidden || pending || (held && !held.released)) return;
+      pending=true;
+      navigator.wakeLock.request("screen").then(function(lock){
+        pending=false; held=lock; say("瀏覽器已啟用常亮");
+        lock.addEventListener("release",function(){if(held===lock){held=null;say("常亮已暫停，輕按頁面重試");}});
+      },function(){pending=false;say("未取得常亮權限，輕按頁面重試");});
+    }
+    keepAwake();
+    document.addEventListener("visibilitychange",keepAwake);
+    document.addEventListener("click",keepAwake);
+  }());
+  </script><script src="board.js"></script></body></html>
