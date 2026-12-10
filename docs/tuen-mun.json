@@ -1,1675 +1,1770 @@
 {
-	"LastModified": 20261210063206,
+	"LastModified": 20261210213211,
 	"StationCode": "TUN",
 	"Latitude": 22.386,
 	"Longitude": 113.964,
-	"ModelTime": 2026120900,
+	"ModelTime": 2026120912,
 	"DailyForecast": [
 		{
 			"ForecastDate": "20261210",
 			"ForecastChanceOfRain": "80%",
 			"ForecastDailyWeather": 60,
-			"ForecastMaximumTemperature": 20.4,
-			"ForecastMinimumTemperature": 16.1
+			"ForecastMaximumTemperature": 22.0,
+			"ForecastMinimumTemperature": 16.5
 		},
 		{
 			"ForecastDate": "20261211",
 			"ForecastChanceOfRain": "80%",
 			"ForecastDailyWeather": 62,
-			"ForecastMaximumTemperature": 18.0,
-			"ForecastMinimumTemperature": 14.1
+			"ForecastMaximumTemperature": 19.2,
+			"ForecastMinimumTemperature": 14.2
 		},
 		{
 			"ForecastDate": "20261212",
 			"ForecastChanceOfRain": "40%",
 			"ForecastDailyWeather": 60,
-			"ForecastMaximumTemperature": 22.2,
-			"ForecastMinimumTemperature": 16.4
+			"ForecastMaximumTemperature": 22.0,
+			"ForecastMinimumTemperature": 16.2
 		},
 		{
 			"ForecastDate": "20261213",
 			"ForecastChanceOfRain": "40%",
 			"ForecastDailyWeather": 60,
-			"ForecastMaximumTemperature": 25.6,
-			"ForecastMinimumTemperature": 20.0
+			"ForecastMaximumTemperature": 24.8,
+			"ForecastMinimumTemperature": 19.0
 		},
 		{
 			"ForecastDate": "20261214",
 			"ForecastChanceOfRain": "20%",
-			"ForecastDailyWeather": 60,
-			"ForecastMaximumTemperature": 22.7,
-			"ForecastMinimumTemperature": 16.6
+			"ForecastDailyWeather": 52,
+			"ForecastMaximumTemperature": 22.6,
+			"ForecastMinimumTemperature": 17.8
 		},
 		{
 			"ForecastDate": "20261215",
 			"ForecastChanceOfRain": "20%",
 			"ForecastDailyWeather": 60,
 			"ForecastMaximumTemperature": 21.4,
-			"ForecastMinimumTemperature": 16.3
+			"ForecastMinimumTemperature": 16.4
 		},
 		{
 			"ForecastDate": "20261216",
 			"ForecastChanceOfRain": "40%",
 			"ForecastDailyWeather": 60,
-			"ForecastMaximumTemperature": 22.5,
-			"ForecastMinimumTemperature": 16.8
+			"ForecastMaximumTemperature": 21.4,
+			"ForecastMinimumTemperature": 16.9
 		},
 		{
 			"ForecastDate": "20261217",
 			"ForecastChanceOfRain": "40%",
 			"ForecastDailyWeather": 60,
-			"ForecastMaximumTemperature": 21.9,
-			"ForecastMinimumTemperature": 16.5
+			"ForecastMaximumTemperature": 21.6,
+			"ForecastMinimumTemperature": 15.7
 		},
 		{
 			"ForecastDate": "20261218",
 			"ForecastChanceOfRain": "40%",
 			"ForecastDailyWeather": 60,
-			"ForecastMaximumTemperature": 22.2,
+			"ForecastMaximumTemperature": 22.5,
 			"ForecastMinimumTemperature": 16.7
+		},
+		{
+			"ForecastDate": "20261219",
+			"ForecastChanceOfRain": "40%",
+			"ForecastDailyWeather": 60,
+			"ForecastMaximumTemperature": 20.9,
+			"ForecastMinimumTemperature": 14.9
 		}
 	],
 	"HourlyWeatherForecast": [
 		{
-			"ForecastHour": "2026120923",
-			"ForecastRelativeHumidity": 87.0,
-			"ForecastTemperature": 19.7,
-			"ForecastWindDirection": 32.0,
-			"ForecastWindSpeed": 14.4
-		},
-		{
-			"ForecastHour": "2026121000",
-			"ForecastRelativeHumidity": 86.0,
-			"ForecastTemperature": 19.4,
-			"ForecastWindDirection": 31.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121001",
-			"ForecastRelativeHumidity": 86.0,
-			"ForecastTemperature": 18.8,
-			"ForecastWindDirection": 31.0,
-			"ForecastWindSpeed": 14.0
-		},
-		{
-			"ForecastHour": "2026121002",
-			"ForecastRelativeHumidity": 85.0,
-			"ForecastTemperature": 18.7,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 32.0,
-			"ForecastWindSpeed": 14.0
-		},
-		{
-			"ForecastHour": "2026121003",
-			"ForecastRelativeHumidity": 83.0,
-			"ForecastTemperature": 18.3,
-			"ForecastWindDirection": 29.0,
-			"ForecastWindSpeed": 9.0
-		},
-		{
-			"ForecastHour": "2026121004",
-			"ForecastRelativeHumidity": 86.0,
-			"ForecastTemperature": 18.0,
-			"ForecastWindDirection": 28.0,
-			"ForecastWindSpeed": 13.0
-		},
-		{
-			"ForecastHour": "2026121005",
-			"ForecastRelativeHumidity": 84.0,
-			"ForecastTemperature": 17.7,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 31.0,
-			"ForecastWindSpeed": 16.9
-		},
-		{
-			"ForecastHour": "2026121006",
-			"ForecastRelativeHumidity": 82.0,
-			"ForecastTemperature": 17.2,
-			"ForecastWindDirection": 29.0,
-			"ForecastWindSpeed": 18.0
-		},
-		{
-			"ForecastHour": "2026121007",
-			"ForecastRelativeHumidity": 81.5,
-			"ForecastTemperature": 16.8,
-			"ForecastWindDirection": 12.0,
-			"ForecastWindSpeed": 18.4
-		},
-		{
-			"ForecastHour": "2026121008",
-			"ForecastRelativeHumidity": 82.1,
-			"ForecastTemperature": 16.5,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 22.0,
-			"ForecastWindSpeed": 19.8
-		},
-		{
-			"ForecastHour": "2026121009",
-			"ForecastRelativeHumidity": 81.8,
-			"ForecastTemperature": 16.7,
-			"ForecastWindDirection": 18.0,
-			"ForecastWindSpeed": 16.2
-		},
-		{
-			"ForecastHour": "2026121010",
-			"ForecastRelativeHumidity": 81.9,
-			"ForecastTemperature": 17.0,
-			"ForecastWindDirection": 19.0,
-			"ForecastWindSpeed": 15.5
-		},
-		{
 			"ForecastHour": "2026121011",
-			"ForecastRelativeHumidity": 80.5,
-			"ForecastTemperature": 17.6,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 21.0,
-			"ForecastWindSpeed": 14.4
+			"ForecastRelativeHumidity": 67.0,
+			"ForecastTemperature": 20.4,
+			"ForecastWindDirection": 13.0,
+			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121012",
-			"ForecastRelativeHumidity": 77.4,
-			"ForecastTemperature": 18.4,
-			"ForecastWindDirection": 23.0,
-			"ForecastWindSpeed": 13.3
+			"ForecastRelativeHumidity": 66.0,
+			"ForecastTemperature": 20.7,
+			"ForecastWindDirection": 360.0,
+			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121013",
-			"ForecastRelativeHumidity": 77.8,
-			"ForecastTemperature": 18.9,
-			"ForecastWindDirection": 29.0,
-			"ForecastWindSpeed": 12.6
+			"ForecastRelativeHumidity": 67.0,
+			"ForecastTemperature": 21.3,
+			"ForecastWindDirection": 341.0,
+			"ForecastWindSpeed": 5.4
 		},
 		{
 			"ForecastHour": "2026121014",
-			"ForecastRelativeHumidity": 78.2,
-			"ForecastTemperature": 19.4,
+			"ForecastRelativeHumidity": 66.0,
+			"ForecastTemperature": 21.8,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 23.0,
-			"ForecastWindSpeed": 11.2
-		},
-		{
-			"ForecastHour": "2026121015",
-			"ForecastRelativeHumidity": 76.1,
-			"ForecastTemperature": 19.9,
-			"ForecastWindDirection": 24.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121016",
-			"ForecastRelativeHumidity": 75.1,
-			"ForecastTemperature": 20.4,
-			"ForecastWindDirection": 16.0,
-			"ForecastWindSpeed": 9.0
-		},
-		{
-			"ForecastHour": "2026121017",
-			"ForecastRelativeHumidity": 76.5,
-			"ForecastTemperature": 20.2,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 43.0,
-			"ForecastWindSpeed": 9.0
-		},
-		{
-			"ForecastHour": "2026121018",
-			"ForecastRelativeHumidity": 76.9,
-			"ForecastTemperature": 19.7,
-			"ForecastWindDirection": 58.0,
-			"ForecastWindSpeed": 8.3
-		},
-		{
-			"ForecastHour": "2026121019",
-			"ForecastRelativeHumidity": 76.2,
-			"ForecastTemperature": 19.3,
-			"ForecastWindDirection": 15.0,
-			"ForecastWindSpeed": 7.2
-		},
-		{
-			"ForecastHour": "2026121020",
-			"ForecastRelativeHumidity": 75.7,
-			"ForecastTemperature": 19.1,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 33.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121021",
-			"ForecastRelativeHumidity": 76.1,
-			"ForecastTemperature": 18.9,
-			"ForecastWindDirection": 10.0,
-			"ForecastWindSpeed": 7.2
-		},
-		{
-			"ForecastHour": "2026121022",
-			"ForecastRelativeHumidity": 79.8,
-			"ForecastTemperature": 18.4,
-			"ForecastWindDirection": 22.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121023",
-			"ForecastRelativeHumidity": 81.3,
-			"ForecastTemperature": 18.1,
-			"ForecastWeather": 62,
-			"ForecastWindDirection": 19.0,
-			"ForecastWindSpeed": 7.9
-		},
-		{
-			"ForecastHour": "2026121100",
-			"ForecastRelativeHumidity": 85.0,
-			"ForecastTemperature": 17.5,
-			"ForecastWindDirection": 20.0,
+			"ForecastWindDirection": 31.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
+			"ForecastHour": "2026121015",
+			"ForecastRelativeHumidity": 65.0,
+			"ForecastTemperature": 21.9,
+			"ForecastWindDirection": 34.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
+			"ForecastHour": "2026121016",
+			"ForecastRelativeHumidity": 64.0,
+			"ForecastTemperature": 21.6,
+			"ForecastWindDirection": 36.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121017",
+			"ForecastRelativeHumidity": 69.0,
+			"ForecastTemperature": 20.7,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121018",
+			"ForecastRelativeHumidity": 66.0,
+			"ForecastTemperature": 20.3,
+			"ForecastWindDirection": 33.0,
+			"ForecastWindSpeed": 11.2
+		},
+		{
+			"ForecastHour": "2026121019",
+			"ForecastRelativeHumidity": 66.0,
+			"ForecastTemperature": 19.9,
+			"ForecastWindDirection": 36.0,
+			"ForecastWindSpeed": 10.4
+		},
+		{
+			"ForecastHour": "2026121020",
+			"ForecastRelativeHumidity": 66.0,
+			"ForecastTemperature": 19.6,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 33.0,
+			"ForecastWindSpeed": 12.6
+		},
+		{
+			"ForecastHour": "2026121021",
+			"ForecastRelativeHumidity": 68.0,
+			"ForecastTemperature": 19.3,
+			"ForecastWindDirection": 33.0,
+			"ForecastWindSpeed": 13.7
+		},
+		{
+			"ForecastHour": "2026121022",
+			"ForecastRelativeHumidity": 67.9,
+			"ForecastTemperature": 19.0,
+			"ForecastWindDirection": 22.0,
+			"ForecastWindSpeed": 14.4
+		},
+		{
+			"ForecastHour": "2026121023",
+			"ForecastRelativeHumidity": 69.4,
+			"ForecastTemperature": 18.8,
+			"ForecastWeather": 62,
+			"ForecastWindDirection": 20.0,
+			"ForecastWindSpeed": 14.0
+		},
+		{
+			"ForecastHour": "2026121100",
+			"ForecastRelativeHumidity": 72.8,
+			"ForecastTemperature": 18.3,
+			"ForecastWindDirection": 22.0,
+			"ForecastWindSpeed": 13.7
+		},
+		{
 			"ForecastHour": "2026121101",
-			"ForecastRelativeHumidity": 87.4,
-			"ForecastTemperature": 17.1,
-			"ForecastWindDirection": 11.0,
-			"ForecastWindSpeed": 7.2
+			"ForecastRelativeHumidity": 77.3,
+			"ForecastTemperature": 17.8,
+			"ForecastWindDirection": 13.0,
+			"ForecastWindSpeed": 11.2
 		},
 		{
 			"ForecastHour": "2026121102",
-			"ForecastRelativeHumidity": 91.0,
-			"ForecastTemperature": 16.8,
+			"ForecastRelativeHumidity": 81.6,
+			"ForecastTemperature": 17.4,
 			"ForecastWeather": 62,
-			"ForecastWindDirection": 10.0,
-			"ForecastWindSpeed": 7.9
+			"ForecastWindDirection": 8.0,
+			"ForecastWindSpeed": 11.2
 		},
 		{
 			"ForecastHour": "2026121103",
-			"ForecastRelativeHumidity": 88.7,
-			"ForecastTemperature": 16.1,
-			"ForecastWindDirection": 14.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastRelativeHumidity": 81.6,
+			"ForecastTemperature": 17.2,
+			"ForecastWindDirection": 12.0,
+			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121104",
-			"ForecastRelativeHumidity": 89.6,
-			"ForecastTemperature": 15.2,
-			"ForecastWindDirection": 14.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastRelativeHumidity": 84.6,
+			"ForecastTemperature": 16.8,
+			"ForecastWindDirection": 12.0,
+			"ForecastWindSpeed": 9.0
 		},
 		{
 			"ForecastHour": "2026121105",
-			"ForecastRelativeHumidity": 90.2,
-			"ForecastTemperature": 14.2,
+			"ForecastRelativeHumidity": 87.2,
+			"ForecastTemperature": 16.5,
 			"ForecastWeather": 62,
 			"ForecastWindDirection": 16.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121106",
-			"ForecastRelativeHumidity": 90.9,
-			"ForecastTemperature": 14.1,
+			"ForecastRelativeHumidity": 89.3,
+			"ForecastTemperature": 16.3,
 			"ForecastWindDirection": 9.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastWindSpeed": 7.9
 		},
 		{
 			"ForecastHour": "2026121107",
-			"ForecastRelativeHumidity": 91.3,
-			"ForecastTemperature": 14.4,
+			"ForecastRelativeHumidity": 89.9,
+			"ForecastTemperature": 15.8,
 			"ForecastWindDirection": 13.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastWindSpeed": 7.9
 		},
 		{
 			"ForecastHour": "2026121108",
-			"ForecastRelativeHumidity": 93.5,
-			"ForecastTemperature": 14.5,
+			"ForecastRelativeHumidity": 91.8,
+			"ForecastTemperature": 15.2,
+			"ForecastWeather": 62,
+			"ForecastWindDirection": 22.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
+			"ForecastHour": "2026121109",
+			"ForecastRelativeHumidity": 94.4,
+			"ForecastTemperature": 14.3,
+			"ForecastWindDirection": 16.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121110",
+			"ForecastRelativeHumidity": 96.4,
+			"ForecastTemperature": 14.2,
+			"ForecastWindDirection": 17.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121111",
+			"ForecastRelativeHumidity": 96.5,
+			"ForecastTemperature": 14.7,
 			"ForecastWeather": 62,
 			"ForecastWindDirection": 22.0,
 			"ForecastWindSpeed": 9.4
 		},
 		{
-			"ForecastHour": "2026121109",
-			"ForecastRelativeHumidity": 94.7,
-			"ForecastTemperature": 14.8,
-			"ForecastWindDirection": 17.0,
-			"ForecastWindSpeed": 8.3
-		},
-		{
-			"ForecastHour": "2026121110",
-			"ForecastRelativeHumidity": 95.8,
-			"ForecastTemperature": 15.1,
-			"ForecastWindDirection": 17.0,
-			"ForecastWindSpeed": 9.0
-		},
-		{
-			"ForecastHour": "2026121111",
-			"ForecastRelativeHumidity": 94.0,
-			"ForecastTemperature": 15.6,
-			"ForecastWeather": 62,
-			"ForecastWindDirection": 22.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
 			"ForecastHour": "2026121112",
-			"ForecastRelativeHumidity": 89.6,
-			"ForecastTemperature": 16.6,
+			"ForecastRelativeHumidity": 94.8,
+			"ForecastTemperature": 15.3,
 			"ForecastWindDirection": 24.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121113",
-			"ForecastRelativeHumidity": 90.8,
-			"ForecastTemperature": 16.7,
-			"ForecastWindDirection": 35.0,
-			"ForecastWindSpeed": 10.8
-		},
-		{
-			"ForecastHour": "2026121114",
-			"ForecastRelativeHumidity": 93.2,
-			"ForecastTemperature": 16.9,
-			"ForecastWeather": 62,
-			"ForecastWindDirection": 30.0,
 			"ForecastWindSpeed": 10.4
 		},
 		{
-			"ForecastHour": "2026121115",
-			"ForecastRelativeHumidity": 92.3,
-			"ForecastTemperature": 17.0,
-			"ForecastWindDirection": 31.0,
-			"ForecastWindSpeed": 10.8
+			"ForecastHour": "2026121113",
+			"ForecastRelativeHumidity": 95.2,
+			"ForecastTemperature": 15.6,
+			"ForecastWindDirection": 39.0,
+			"ForecastWindSpeed": 11.2
 		},
 		{
-			"ForecastHour": "2026121116",
-			"ForecastRelativeHumidity": 93.2,
-			"ForecastTemperature": 17.2,
-			"ForecastWindDirection": 22.0,
+			"ForecastHour": "2026121114",
+			"ForecastRelativeHumidity": 95.0,
+			"ForecastTemperature": 16.2,
+			"ForecastWeather": 62,
+			"ForecastWindDirection": 40.0,
 			"ForecastWindSpeed": 10.1
 		},
 		{
-			"ForecastHour": "2026121117",
-			"ForecastRelativeHumidity": 94.9,
-			"ForecastTemperature": 17.2,
-			"ForecastWeather": 62,
-			"ForecastWindDirection": 48.0,
+			"ForecastHour": "2026121115",
+			"ForecastRelativeHumidity": 93.4,
+			"ForecastTemperature": 16.8,
+			"ForecastWindDirection": 46.0,
+			"ForecastWindSpeed": 10.4
+		},
+		{
+			"ForecastHour": "2026121116",
+			"ForecastRelativeHumidity": 94.7,
+			"ForecastTemperature": 17.0,
+			"ForecastWindDirection": 21.0,
 			"ForecastWindSpeed": 9.7
 		},
 		{
+			"ForecastHour": "2026121117",
+			"ForecastRelativeHumidity": 96.8,
+			"ForecastTemperature": 17.2,
+			"ForecastWeather": 62,
+			"ForecastWindDirection": 55.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
 			"ForecastHour": "2026121118",
-			"ForecastRelativeHumidity": 94.3,
-			"ForecastTemperature": 17.3,
-			"ForecastWindDirection": 68.0,
+			"ForecastRelativeHumidity": 95.8,
+			"ForecastTemperature": 17.7,
+			"ForecastWindDirection": 74.0,
 			"ForecastWindSpeed": 9.0
 		},
 		{
 			"ForecastHour": "2026121119",
-			"ForecastRelativeHumidity": 92.7,
-			"ForecastTemperature": 17.4,
-			"ForecastWindDirection": 22.0,
+			"ForecastRelativeHumidity": 94.8,
+			"ForecastTemperature": 18.1,
+			"ForecastWindDirection": 29.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121120",
-			"ForecastRelativeHumidity": 90.8,
-			"ForecastTemperature": 17.7,
+			"ForecastRelativeHumidity": 92.9,
+			"ForecastTemperature": 18.4,
 			"ForecastWeather": 62,
-			"ForecastWindDirection": 40.0,
+			"ForecastWindDirection": 48.0,
 			"ForecastWindSpeed": 7.9
 		},
 		{
 			"ForecastHour": "2026121121",
-			"ForecastRelativeHumidity": 90.2,
-			"ForecastTemperature": 17.9,
-			"ForecastWindDirection": 16.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121122",
-			"ForecastRelativeHumidity": 89.8,
-			"ForecastTemperature": 18.0,
-			"ForecastWindDirection": 28.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121123",
-			"ForecastRelativeHumidity": 88.8,
-			"ForecastTemperature": 17.8,
-			"ForecastWeather": 60,
+			"ForecastRelativeHumidity": 91.6,
+			"ForecastTemperature": 18.8,
 			"ForecastWindDirection": 21.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
+			"ForecastHour": "2026121122",
+			"ForecastRelativeHumidity": 90.3,
+			"ForecastTemperature": 19.2,
+			"ForecastWindDirection": 31.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
+			"ForecastHour": "2026121123",
+			"ForecastRelativeHumidity": 89.3,
+			"ForecastTemperature": 18.5,
+			"ForecastWeather": 62,
+			"ForecastWindDirection": 24.0,
+			"ForecastWindSpeed": 8.3
+		},
+		{
 			"ForecastHour": "2026121200",
-			"ForecastRelativeHumidity": 90.0,
-			"ForecastTemperature": 17.1,
-			"ForecastWindDirection": 22.0,
+			"ForecastRelativeHumidity": 89.9,
+			"ForecastTemperature": 17.3,
+			"ForecastWindDirection": 25.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121201",
-			"ForecastRelativeHumidity": 89.1,
+			"ForecastRelativeHumidity": 89.2,
 			"ForecastTemperature": 16.5,
-			"ForecastWindDirection": 15.0,
-			"ForecastWindSpeed": 7.2
+			"ForecastWindDirection": 18.0,
+			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121202",
-			"ForecastRelativeHumidity": 88.6,
-			"ForecastTemperature": 16.4,
+			"ForecastRelativeHumidity": 89.9,
+			"ForecastTemperature": 16.2,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 12.0,
-			"ForecastWindSpeed": 7.9
+			"ForecastWindDirection": 15.0,
+			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121203",
-			"ForecastRelativeHumidity": 85.4,
-			"ForecastTemperature": 16.6,
-			"ForecastWindDirection": 15.0,
+			"ForecastRelativeHumidity": 86.5,
+			"ForecastTemperature": 16.4,
+			"ForecastWindDirection": 18.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121204",
-			"ForecastRelativeHumidity": 85.1,
-			"ForecastTemperature": 16.7,
-			"ForecastWindDirection": 15.0,
-			"ForecastWindSpeed": 7.2
-		},
-		{
-			"ForecastHour": "2026121205",
-			"ForecastRelativeHumidity": 84.4,
-			"ForecastTemperature": 16.7,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 7.2
-		},
-		{
-			"ForecastHour": "2026121206",
-			"ForecastRelativeHumidity": 84.3,
-			"ForecastTemperature": 16.8,
-			"ForecastWindDirection": 13.0,
-			"ForecastWindSpeed": 7.2
-		},
-		{
-			"ForecastHour": "2026121207",
-			"ForecastRelativeHumidity": 84.3,
-			"ForecastTemperature": 17.0,
-			"ForecastWindDirection": 19.0,
+			"ForecastRelativeHumidity": 86.5,
+			"ForecastTemperature": 16.5,
+			"ForecastWindDirection": 18.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
-			"ForecastHour": "2026121208",
-			"ForecastRelativeHumidity": 85.4,
-			"ForecastTemperature": 17.3,
+			"ForecastHour": "2026121205",
+			"ForecastRelativeHumidity": 86.2,
+			"ForecastTemperature": 16.6,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 30.0,
-			"ForecastWindSpeed": 9.0
+			"ForecastWindDirection": 22.0,
+			"ForecastWindSpeed": 6.8
+		},
+		{
+			"ForecastHour": "2026121206",
+			"ForecastRelativeHumidity": 86.1,
+			"ForecastTemperature": 16.8,
+			"ForecastWindDirection": 16.0,
+			"ForecastWindSpeed": 6.8
+		},
+		{
+			"ForecastHour": "2026121207",
+			"ForecastRelativeHumidity": 86.1,
+			"ForecastTemperature": 17.1,
+			"ForecastWindDirection": 24.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
+			"ForecastHour": "2026121208",
+			"ForecastRelativeHumidity": 86.9,
+			"ForecastTemperature": 17.6,
+			"ForecastWeather": 52,
+			"ForecastWindDirection": 38.0,
+			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121209",
-			"ForecastRelativeHumidity": 84.2,
-			"ForecastTemperature": 18.0,
-			"ForecastWindDirection": 25.0,
-			"ForecastWindSpeed": 7.9
+			"ForecastRelativeHumidity": 86.8,
+			"ForecastTemperature": 18.2,
+			"ForecastWindDirection": 33.0,
+			"ForecastWindSpeed": 9.4
 		},
 		{
 			"ForecastHour": "2026121210",
-			"ForecastRelativeHumidity": 83.1,
-			"ForecastTemperature": 18.7,
-			"ForecastWindDirection": 33.0,
-			"ForecastWindSpeed": 9.0
+			"ForecastRelativeHumidity": 87.1,
+			"ForecastTemperature": 18.9,
+			"ForecastWindDirection": 48.0,
+			"ForecastWindSpeed": 9.7
 		},
 		{
 			"ForecastHour": "2026121211",
-			"ForecastRelativeHumidity": 80.5,
-			"ForecastTemperature": 19.6,
+			"ForecastRelativeHumidity": 85.5,
+			"ForecastTemperature": 19.8,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 48.0,
-			"ForecastWindSpeed": 9.4
+			"ForecastWindDirection": 66.0,
+			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121212",
-			"ForecastRelativeHumidity": 77.2,
-			"ForecastTemperature": 20.7,
-			"ForecastWindDirection": 72.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121213",
-			"ForecastRelativeHumidity": 77.2,
-			"ForecastTemperature": 21.1,
-			"ForecastWindDirection": 104.0,
+			"ForecastRelativeHumidity": 82.6,
+			"ForecastTemperature": 20.8,
+			"ForecastWindDirection": 80.0,
 			"ForecastWindSpeed": 11.2
 		},
 		{
-			"ForecastHour": "2026121214",
-			"ForecastRelativeHumidity": 76.9,
-			"ForecastTemperature": 21.7,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 129.0,
-			"ForecastWindSpeed": 10.8
+			"ForecastHour": "2026121213",
+			"ForecastRelativeHumidity": 81.9,
+			"ForecastTemperature": 21.3,
+			"ForecastWindDirection": 116.0,
+			"ForecastWindSpeed": 12.2
 		},
 		{
-			"ForecastHour": "2026121215",
-			"ForecastRelativeHumidity": 76.0,
-			"ForecastTemperature": 22.1,
-			"ForecastWindDirection": 129.0,
+			"ForecastHour": "2026121214",
+			"ForecastRelativeHumidity": 81.0,
+			"ForecastTemperature": 21.9,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 131.0,
 			"ForecastWindSpeed": 11.5
 		},
 		{
+			"ForecastHour": "2026121215",
+			"ForecastRelativeHumidity": 81.5,
+			"ForecastTemperature": 22.0,
+			"ForecastWindDirection": 136.0,
+			"ForecastWindSpeed": 11.9
+		},
+		{
 			"ForecastHour": "2026121216",
-			"ForecastRelativeHumidity": 77.3,
-			"ForecastTemperature": 22.2,
-			"ForecastWindDirection": 123.0,
-			"ForecastWindSpeed": 10.1
+			"ForecastRelativeHumidity": 82.6,
+			"ForecastTemperature": 22.0,
+			"ForecastWindDirection": 127.0,
+			"ForecastWindSpeed": 11.2
 		},
 		{
 			"ForecastHour": "2026121217",
-			"ForecastRelativeHumidity": 82.1,
+			"ForecastRelativeHumidity": 85.9,
 			"ForecastTemperature": 21.5,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 109.0,
-			"ForecastWindSpeed": 10.1
+			"ForecastWindDirection": 117.0,
+			"ForecastWindSpeed": 10.8
 		},
 		{
 			"ForecastHour": "2026121218",
-			"ForecastRelativeHumidity": 84.2,
-			"ForecastTemperature": 21.2,
-			"ForecastWindDirection": 111.0,
-			"ForecastWindSpeed": 9.0
+			"ForecastRelativeHumidity": 86.5,
+			"ForecastTemperature": 21.4,
+			"ForecastWindDirection": 120.0,
+			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121219",
-			"ForecastRelativeHumidity": 85.2,
-			"ForecastTemperature": 21.2,
-			"ForecastWindDirection": 105.0,
-			"ForecastWindSpeed": 8.3
+			"ForecastRelativeHumidity": 86.0,
+			"ForecastTemperature": 21.5,
+			"ForecastWindDirection": 124.0,
+			"ForecastWindSpeed": 9.7
 		},
 		{
 			"ForecastHour": "2026121220",
-			"ForecastRelativeHumidity": 84.8,
-			"ForecastTemperature": 21.5,
+			"ForecastRelativeHumidity": 84.9,
+			"ForecastTemperature": 21.6,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 108.0,
-			"ForecastWindSpeed": 8.6
+			"ForecastWindDirection": 116.0,
+			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121221",
-			"ForecastRelativeHumidity": 84.8,
-			"ForecastTemperature": 21.0,
-			"ForecastWindDirection": 95.0,
-			"ForecastWindSpeed": 9.0
+			"ForecastRelativeHumidity": 85.1,
+			"ForecastTemperature": 20.7,
+			"ForecastWindDirection": 118.0,
+			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121222",
-			"ForecastRelativeHumidity": 84.9,
-			"ForecastTemperature": 20.5,
-			"ForecastWindDirection": 85.0,
-			"ForecastWindSpeed": 8.6
-		},
-		{
-			"ForecastHour": "2026121223",
-			"ForecastRelativeHumidity": 84.5,
-			"ForecastTemperature": 20.1,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 90.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121300",
-			"ForecastRelativeHumidity": 85.6,
-			"ForecastTemperature": 20.0,
-			"ForecastWindDirection": 72.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121301",
-			"ForecastRelativeHumidity": 85.7,
-			"ForecastTemperature": 20.3,
-			"ForecastWindDirection": 99.0,
-			"ForecastWindSpeed": 9.0
-		},
-		{
-			"ForecastHour": "2026121302",
-			"ForecastRelativeHumidity": 86.6,
-			"ForecastTemperature": 20.5,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 54.0,
+			"ForecastRelativeHumidity": 85.9,
+			"ForecastTemperature": 19.8,
+			"ForecastWindDirection": 93.0,
 			"ForecastWindSpeed": 9.4
 		},
 		{
+			"ForecastHour": "2026121223",
+			"ForecastRelativeHumidity": 85.5,
+			"ForecastTemperature": 19.0,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 95.0,
+			"ForecastWindSpeed": 11.2
+		},
+		{
+			"ForecastHour": "2026121300",
+			"ForecastRelativeHumidity": 86.4,
+			"ForecastTemperature": 19.0,
+			"ForecastWindDirection": 78.0,
+			"ForecastWindSpeed": 11.2
+		},
+		{
+			"ForecastHour": "2026121301",
+			"ForecastRelativeHumidity": 86.7,
+			"ForecastTemperature": 19.2,
+			"ForecastWindDirection": 110.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121302",
+			"ForecastRelativeHumidity": 87.7,
+			"ForecastTemperature": 19.4,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 60.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
 			"ForecastHour": "2026121303",
-			"ForecastRelativeHumidity": 84.1,
-			"ForecastTemperature": 20.8,
-			"ForecastWindDirection": 61.0,
+			"ForecastRelativeHumidity": 85.1,
+			"ForecastTemperature": 19.7,
+			"ForecastWindDirection": 67.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121304",
-			"ForecastRelativeHumidity": 84.4,
-			"ForecastTemperature": 20.9,
-			"ForecastWindDirection": 54.0,
+			"ForecastRelativeHumidity": 85.5,
+			"ForecastTemperature": 19.9,
+			"ForecastWindDirection": 59.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121305",
-			"ForecastRelativeHumidity": 85.0,
-			"ForecastTemperature": 21.0,
+			"ForecastRelativeHumidity": 86.4,
+			"ForecastTemperature": 20.0,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 52.0,
-			"ForecastWindSpeed": 8.3
+			"ForecastWindDirection": 55.0,
+			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121306",
-			"ForecastRelativeHumidity": 86.4,
-			"ForecastTemperature": 21.0,
-			"ForecastWindDirection": 48.0,
+			"ForecastRelativeHumidity": 87.6,
+			"ForecastTemperature": 20.1,
+			"ForecastWindDirection": 56.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121307",
-			"ForecastRelativeHumidity": 86.8,
-			"ForecastTemperature": 21.3,
-			"ForecastWindDirection": 58.0,
+			"ForecastRelativeHumidity": 88.0,
+			"ForecastTemperature": 20.5,
+			"ForecastWindDirection": 63.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121308",
-			"ForecastRelativeHumidity": 87.1,
-			"ForecastTemperature": 21.8,
+			"ForecastRelativeHumidity": 88.4,
+			"ForecastTemperature": 21.0,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 68.0,
+			"ForecastWindDirection": 74.0,
 			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121309",
-			"ForecastRelativeHumidity": 85.5,
-			"ForecastTemperature": 22.6,
-			"ForecastWindDirection": 59.0,
-			"ForecastWindSpeed": 9.0
-		},
-		{
-			"ForecastHour": "2026121310",
-			"ForecastRelativeHumidity": 84.8,
-			"ForecastTemperature": 23.3,
-			"ForecastWindDirection": 83.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121311",
-			"ForecastRelativeHumidity": 82.7,
-			"ForecastTemperature": 24.1,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 104.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121312",
-			"ForecastRelativeHumidity": 79.6,
-			"ForecastTemperature": 24.9,
-			"ForecastWindDirection": 108.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121313",
-			"ForecastRelativeHumidity": 79.3,
-			"ForecastTemperature": 25.1,
-			"ForecastWindDirection": 127.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121314",
-			"ForecastRelativeHumidity": 79.1,
-			"ForecastTemperature": 25.6,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 150.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121315",
-			"ForecastRelativeHumidity": 79.4,
-			"ForecastTemperature": 25.5,
-			"ForecastWindDirection": 152.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121316",
-			"ForecastRelativeHumidity": 80.5,
-			"ForecastTemperature": 25.1,
-			"ForecastWindDirection": 145.0,
-			"ForecastWindSpeed": 8.6
-		},
-		{
-			"ForecastHour": "2026121317",
-			"ForecastRelativeHumidity": 85.5,
-			"ForecastTemperature": 24.0,
-			"ForecastWeather": 52,
-			"ForecastWindDirection": 127.0,
-			"ForecastWindSpeed": 8.3
-		},
-		{
-			"ForecastHour": "2026121318",
-			"ForecastRelativeHumidity": 87.7,
-			"ForecastTemperature": 23.2,
-			"ForecastWindDirection": 124.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121319",
-			"ForecastRelativeHumidity": 88.4,
-			"ForecastTemperature": 23.0,
-			"ForecastWindDirection": 130.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121320",
-			"ForecastRelativeHumidity": 88.1,
-			"ForecastTemperature": 22.9,
-			"ForecastWeather": 711,
-			"ForecastWindDirection": 122.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121321",
-			"ForecastRelativeHumidity": 88.2,
-			"ForecastTemperature": 22.9,
-			"ForecastWindDirection": 111.0,
-			"ForecastWindSpeed": 6.1
-		},
-		{
-			"ForecastHour": "2026121322",
-			"ForecastRelativeHumidity": 88.4,
-			"ForecastTemperature": 22.8,
-			"ForecastWindDirection": 80.0,
-			"ForecastWindSpeed": 6.5
-		},
-		{
-			"ForecastHour": "2026121323",
-			"ForecastRelativeHumidity": 87.6,
-			"ForecastTemperature": 22.7,
-			"ForecastWeather": 711,
-			"ForecastWindDirection": 70.0,
-			"ForecastWindSpeed": 6.5
-		},
-		{
-			"ForecastHour": "2026121400",
-			"ForecastRelativeHumidity": 88.1,
-			"ForecastTemperature": 22.6,
-			"ForecastWindDirection": 52.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121401",
-			"ForecastRelativeHumidity": 87.7,
-			"ForecastTemperature": 22.6,
-			"ForecastWindDirection": 51.0,
-			"ForecastWindSpeed": 5.4
-		},
-		{
-			"ForecastHour": "2026121402",
-			"ForecastRelativeHumidity": 88.3,
-			"ForecastTemperature": 22.5,
-			"ForecastWeather": 711,
-			"ForecastWindDirection": 28.0,
-			"ForecastWindSpeed": 6.1
-		},
-		{
-			"ForecastHour": "2026121403",
-			"ForecastRelativeHumidity": 85.6,
-			"ForecastTemperature": 22.4,
-			"ForecastWindDirection": 26.0,
-			"ForecastWindSpeed": 5.8
-		},
-		{
-			"ForecastHour": "2026121404",
-			"ForecastRelativeHumidity": 85.5,
-			"ForecastTemperature": 22.2,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 5.4
-		},
-		{
-			"ForecastHour": "2026121405",
-			"ForecastRelativeHumidity": 86.2,
-			"ForecastTemperature": 21.9,
-			"ForecastWeather": 711,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 5.8
-		},
-		{
-			"ForecastHour": "2026121406",
-			"ForecastRelativeHumidity": 86.7,
-			"ForecastTemperature": 21.3,
-			"ForecastWindDirection": 13.0,
-			"ForecastWindSpeed": 6.1
-		},
-		{
-			"ForecastHour": "2026121407",
-			"ForecastRelativeHumidity": 86.4,
-			"ForecastTemperature": 20.9,
-			"ForecastWindDirection": 18.0,
-			"ForecastWindSpeed": 6.5
-		},
-		{
-			"ForecastHour": "2026121408",
-			"ForecastRelativeHumidity": 86.1,
-			"ForecastTemperature": 20.8,
-			"ForecastWeather": 52,
-			"ForecastWindDirection": 26.0,
-			"ForecastWindSpeed": 8.6
-		},
-		{
-			"ForecastHour": "2026121409",
-			"ForecastRelativeHumidity": 83.1,
-			"ForecastTemperature": 21.3,
-			"ForecastWindDirection": 19.0,
-			"ForecastWindSpeed": 7.9
-		},
-		{
-			"ForecastHour": "2026121410",
-			"ForecastRelativeHumidity": 80.4,
-			"ForecastTemperature": 21.7,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 9.0
-		},
-		{
-			"ForecastHour": "2026121411",
-			"ForecastRelativeHumidity": 76.5,
-			"ForecastTemperature": 22.0,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 22.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121412",
-			"ForecastRelativeHumidity": 72.3,
-			"ForecastTemperature": 22.4,
-			"ForecastWindDirection": 26.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121413",
-			"ForecastRelativeHumidity": 71.4,
-			"ForecastTemperature": 22.3,
-			"ForecastWindDirection": 38.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121414",
-			"ForecastRelativeHumidity": 70.6,
-			"ForecastTemperature": 22.7,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 38.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121415",
-			"ForecastRelativeHumidity": 69.9,
-			"ForecastTemperature": 22.5,
-			"ForecastWindDirection": 40.0,
-			"ForecastWindSpeed": 10.8
-		},
-		{
-			"ForecastHour": "2026121416",
-			"ForecastRelativeHumidity": 70.0,
-			"ForecastTemperature": 22.2,
-			"ForecastWindDirection": 26.0,
-			"ForecastWindSpeed": 9.4
-		},
-		{
-			"ForecastHour": "2026121417",
-			"ForecastRelativeHumidity": 72.9,
-			"ForecastTemperature": 21.4,
-			"ForecastWeather": 52,
-			"ForecastWindDirection": 58.0,
-			"ForecastWindSpeed": 9.4
-		},
-		{
-			"ForecastHour": "2026121418",
-			"ForecastRelativeHumidity": 74.6,
-			"ForecastTemperature": 20.3,
+			"ForecastRelativeHumidity": 87.8,
+			"ForecastTemperature": 21.6,
 			"ForecastWindDirection": 72.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
+			"ForecastHour": "2026121310",
+			"ForecastRelativeHumidity": 87.5,
+			"ForecastTemperature": 22.2,
+			"ForecastWindDirection": 97.0,
+			"ForecastWindSpeed": 8.3
+		},
+		{
+			"ForecastHour": "2026121311",
+			"ForecastRelativeHumidity": 85.8,
+			"ForecastTemperature": 23.1,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 112.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121312",
+			"ForecastRelativeHumidity": 82.8,
+			"ForecastTemperature": 23.9,
+			"ForecastWindDirection": 114.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121313",
+			"ForecastRelativeHumidity": 82.9,
+			"ForecastTemperature": 24.0,
+			"ForecastWindDirection": 130.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121314",
+			"ForecastRelativeHumidity": 82.2,
+			"ForecastTemperature": 24.5,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 145.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121315",
+			"ForecastRelativeHumidity": 82.0,
+			"ForecastTemperature": 24.8,
+			"ForecastWindDirection": 148.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121316",
+			"ForecastRelativeHumidity": 82.7,
+			"ForecastTemperature": 24.7,
+			"ForecastWindDirection": 134.0,
+			"ForecastWindSpeed": 8.3
+		},
+		{
+			"ForecastHour": "2026121317",
+			"ForecastRelativeHumidity": 87.4,
+			"ForecastTemperature": 23.9,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 124.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121318",
+			"ForecastRelativeHumidity": 89.5,
+			"ForecastTemperature": 23.4,
+			"ForecastWindDirection": 124.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121319",
+			"ForecastRelativeHumidity": 90.3,
+			"ForecastTemperature": 23.2,
+			"ForecastWindDirection": 123.0,
+			"ForecastWindSpeed": 6.5
+		},
+		{
+			"ForecastHour": "2026121320",
+			"ForecastRelativeHumidity": 90.0,
+			"ForecastTemperature": 23.1,
+			"ForecastWeather": 711,
+			"ForecastWindDirection": 113.0,
+			"ForecastWindSpeed": 6.5
+		},
+		{
+			"ForecastHour": "2026121321",
+			"ForecastRelativeHumidity": 89.5,
+			"ForecastTemperature": 23.1,
+			"ForecastWindDirection": 99.0,
+			"ForecastWindSpeed": 5.0
+		},
+		{
+			"ForecastHour": "2026121322",
+			"ForecastRelativeHumidity": 90.0,
+			"ForecastTemperature": 22.9,
+			"ForecastWindDirection": 79.0,
+			"ForecastWindSpeed": 5.8
+		},
+		{
+			"ForecastHour": "2026121323",
+			"ForecastRelativeHumidity": 89.5,
+			"ForecastTemperature": 22.7,
+			"ForecastWeather": 711,
+			"ForecastWindDirection": 68.0,
+			"ForecastWindSpeed": 5.4
+		},
+		{
+			"ForecastHour": "2026121400",
+			"ForecastRelativeHumidity": 89.7,
+			"ForecastTemperature": 22.6,
+			"ForecastWindDirection": 50.0,
+			"ForecastWindSpeed": 5.8
+		},
+		{
+			"ForecastHour": "2026121401",
+			"ForecastRelativeHumidity": 88.9,
+			"ForecastTemperature": 22.6,
+			"ForecastWindDirection": 44.0,
+			"ForecastWindSpeed": 4.3
+		},
+		{
+			"ForecastHour": "2026121402",
+			"ForecastRelativeHumidity": 89.1,
+			"ForecastTemperature": 22.5,
+			"ForecastWeather": 711,
+			"ForecastWindDirection": 20.0,
+			"ForecastWindSpeed": 5.4
+		},
+		{
+			"ForecastHour": "2026121403",
+			"ForecastRelativeHumidity": 86.0,
+			"ForecastTemperature": 22.3,
+			"ForecastWindDirection": 19.0,
+			"ForecastWindSpeed": 5.0
+		},
+		{
+			"ForecastHour": "2026121404",
+			"ForecastRelativeHumidity": 85.7,
+			"ForecastTemperature": 21.9,
+			"ForecastWindDirection": 16.0,
+			"ForecastWindSpeed": 5.4
+		},
+		{
+			"ForecastHour": "2026121405",
+			"ForecastRelativeHumidity": 85.6,
+			"ForecastTemperature": 21.5,
+			"ForecastWeather": 711,
+			"ForecastWindDirection": 18.0,
+			"ForecastWindSpeed": 6.1
+		},
+		{
+			"ForecastHour": "2026121406",
+			"ForecastRelativeHumidity": 85.0,
+			"ForecastTemperature": 21.0,
+			"ForecastWindDirection": 10.0,
+			"ForecastWindSpeed": 6.5
+		},
+		{
+			"ForecastHour": "2026121407",
+			"ForecastRelativeHumidity": 83.6,
+			"ForecastTemperature": 20.7,
+			"ForecastWindDirection": 15.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121408",
+			"ForecastRelativeHumidity": 82.2,
+			"ForecastTemperature": 20.6,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 23.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121409",
+			"ForecastRelativeHumidity": 80.2,
+			"ForecastTemperature": 20.9,
+			"ForecastWindDirection": 16.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121410",
+			"ForecastRelativeHumidity": 77.8,
+			"ForecastTemperature": 21.3,
+			"ForecastWindDirection": 16.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121411",
+			"ForecastRelativeHumidity": 74.6,
+			"ForecastTemperature": 21.8,
+			"ForecastWeather": 52,
+			"ForecastWindDirection": 21.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121412",
+			"ForecastRelativeHumidity": 71.4,
+			"ForecastTemperature": 22.6,
+			"ForecastWindDirection": 16.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121413",
+			"ForecastRelativeHumidity": 71.2,
+			"ForecastTemperature": 22.5,
+			"ForecastWindDirection": 26.0,
+			"ForecastWindSpeed": 10.4
+		},
+		{
+			"ForecastHour": "2026121414",
+			"ForecastRelativeHumidity": 71.2,
+			"ForecastTemperature": 22.5,
+			"ForecastWeather": 52,
+			"ForecastWindDirection": 24.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121415",
+			"ForecastRelativeHumidity": 70.2,
+			"ForecastTemperature": 22.4,
+			"ForecastWindDirection": 28.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
+			"ForecastHour": "2026121416",
+			"ForecastRelativeHumidity": 70.1,
+			"ForecastTemperature": 22.5,
+			"ForecastWindDirection": 18.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121417",
+			"ForecastRelativeHumidity": 73.3,
+			"ForecastTemperature": 21.9,
+			"ForecastWeather": 52,
+			"ForecastWindDirection": 48.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121418",
+			"ForecastRelativeHumidity": 75.3,
+			"ForecastTemperature": 21.0,
+			"ForecastWindDirection": 66.0,
+			"ForecastWindSpeed": 8.3
+		},
+		{
 			"ForecastHour": "2026121419",
-			"ForecastRelativeHumidity": 74.5,
-			"ForecastTemperature": 19.5,
-			"ForecastWindDirection": 25.0,
+			"ForecastRelativeHumidity": 75.6,
+			"ForecastTemperature": 20.4,
+			"ForecastWindDirection": 29.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121420",
-			"ForecastRelativeHumidity": 73.9,
-			"ForecastTemperature": 18.9,
+			"ForecastRelativeHumidity": 74.9,
+			"ForecastTemperature": 20.0,
 			"ForecastWeather": 711,
 			"ForecastWindDirection": 46.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121421",
-			"ForecastRelativeHumidity": 73.7,
-			"ForecastTemperature": 18.1,
+			"ForecastRelativeHumidity": 74.1,
+			"ForecastTemperature": 19.4,
 			"ForecastWindDirection": 16.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121422",
-			"ForecastRelativeHumidity": 73.1,
-			"ForecastTemperature": 17.3,
-			"ForecastWindDirection": 29.0,
+			"ForecastRelativeHumidity": 73.9,
+			"ForecastTemperature": 18.6,
+			"ForecastWindDirection": 28.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121423",
-			"ForecastRelativeHumidity": 72.7,
-			"ForecastTemperature": 16.6,
+			"ForecastRelativeHumidity": 73.8,
+			"ForecastTemperature": 17.8,
 			"ForecastWeather": 711,
-			"ForecastWindDirection": 26.0,
-			"ForecastWindSpeed": 8.3
-		},
-		{
-			"ForecastHour": "2026121500",
-			"ForecastRelativeHumidity": 73.5,
-			"ForecastTemperature": 16.3,
-			"ForecastWindDirection": 27.0,
+			"ForecastWindDirection": 23.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
+			"ForecastHour": "2026121500",
+			"ForecastRelativeHumidity": 74.8,
+			"ForecastTemperature": 17.5,
+			"ForecastWindDirection": 25.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
 			"ForecastHour": "2026121501",
-			"ForecastRelativeHumidity": 73.2,
-			"ForecastTemperature": 17.1,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 7.2
+			"ForecastRelativeHumidity": 74.7,
+			"ForecastTemperature": 17.6,
+			"ForecastWindDirection": 19.0,
+			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121502",
-			"ForecastRelativeHumidity": 73.5,
-			"ForecastTemperature": 17.8,
-			"ForecastWeather": 60,
+			"ForecastRelativeHumidity": 75.0,
+			"ForecastTemperature": 17.6,
+			"ForecastWeather": 711,
 			"ForecastWindDirection": 16.0,
-			"ForecastWindSpeed": 7.9
+			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121503",
-			"ForecastRelativeHumidity": 71.7,
-			"ForecastTemperature": 18.5,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121504",
-			"ForecastRelativeHumidity": 72.3,
-			"ForecastTemperature": 18.3,
-			"ForecastWindDirection": 18.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121505",
-			"ForecastRelativeHumidity": 72.7,
-			"ForecastTemperature": 18.1,
-			"ForecastWeather": 711,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121506",
-			"ForecastRelativeHumidity": 73.9,
-			"ForecastTemperature": 18.0,
-			"ForecastWindDirection": 15.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121507",
-			"ForecastRelativeHumidity": 74.8,
-			"ForecastTemperature": 18.1,
-			"ForecastWindDirection": 22.0,
+			"ForecastRelativeHumidity": 73.0,
+			"ForecastTemperature": 17.4,
+			"ForecastWindDirection": 19.0,
 			"ForecastWindSpeed": 7.2
 		},
 		{
+			"ForecastHour": "2026121504",
+			"ForecastRelativeHumidity": 73.6,
+			"ForecastTemperature": 17.0,
+			"ForecastWindDirection": 18.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121505",
+			"ForecastRelativeHumidity": 73.4,
+			"ForecastTemperature": 16.6,
+			"ForecastWeather": 711,
+			"ForecastWindDirection": 20.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121506",
+			"ForecastRelativeHumidity": 74.6,
+			"ForecastTemperature": 16.4,
+			"ForecastWindDirection": 14.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121507",
+			"ForecastRelativeHumidity": 75.5,
+			"ForecastTemperature": 16.5,
+			"ForecastWindDirection": 19.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
 			"ForecastHour": "2026121508",
-			"ForecastRelativeHumidity": 76.0,
-			"ForecastTemperature": 18.2,
+			"ForecastRelativeHumidity": 76.5,
+			"ForecastTemperature": 16.9,
 			"ForecastWeather": 52,
-			"ForecastWindDirection": 32.0,
-			"ForecastWindSpeed": 9.4
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 9.7
 		},
 		{
 			"ForecastHour": "2026121509",
-			"ForecastRelativeHumidity": 75.6,
-			"ForecastTemperature": 18.7,
-			"ForecastWindDirection": 27.0,
+			"ForecastRelativeHumidity": 76.0,
+			"ForecastTemperature": 17.6,
+			"ForecastWindDirection": 24.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121510",
-			"ForecastRelativeHumidity": 75.8,
-			"ForecastTemperature": 19.2,
-			"ForecastWindDirection": 36.0,
-			"ForecastWindSpeed": 9.4
+			"ForecastRelativeHumidity": 76.0,
+			"ForecastTemperature": 18.4,
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 9.0
 		},
 		{
 			"ForecastHour": "2026121511",
-			"ForecastRelativeHumidity": 74.7,
-			"ForecastTemperature": 19.9,
-			"ForecastWeather": 52,
-			"ForecastWindDirection": 52.0,
-			"ForecastWindSpeed": 10.1
+			"ForecastRelativeHumidity": 74.5,
+			"ForecastTemperature": 19.4,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 48.0,
+			"ForecastWindSpeed": 9.4
 		},
 		{
 			"ForecastHour": "2026121512",
-			"ForecastRelativeHumidity": 73.5,
-			"ForecastTemperature": 20.5,
-			"ForecastWindDirection": 64.0,
-			"ForecastWindSpeed": 10.1
+			"ForecastRelativeHumidity": 72.8,
+			"ForecastTemperature": 20.2,
+			"ForecastWindDirection": 52.0,
+			"ForecastWindSpeed": 9.7
 		},
 		{
 			"ForecastHour": "2026121513",
-			"ForecastRelativeHumidity": 75.0,
-			"ForecastTemperature": 20.7,
-			"ForecastWindDirection": 93.0,
-			"ForecastWindSpeed": 10.8
-		},
-		{
-			"ForecastHour": "2026121514",
-			"ForecastRelativeHumidity": 76.3,
-			"ForecastTemperature": 21.2,
-			"ForecastWeather": 52,
-			"ForecastWindDirection": 127.0,
+			"ForecastRelativeHumidity": 73.8,
+			"ForecastTemperature": 20.5,
+			"ForecastWindDirection": 85.0,
 			"ForecastWindSpeed": 10.4
 		},
 		{
+			"ForecastHour": "2026121514",
+			"ForecastRelativeHumidity": 74.5,
+			"ForecastTemperature": 21.2,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 118.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
 			"ForecastHour": "2026121515",
-			"ForecastRelativeHumidity": 75.6,
-			"ForecastTemperature": 21.3,
+			"ForecastRelativeHumidity": 74.5,
+			"ForecastTemperature": 21.4,
 			"ForecastWindDirection": 134.0,
-			"ForecastWindSpeed": 11.2
+			"ForecastWindSpeed": 10.4
 		},
 		{
 			"ForecastHour": "2026121516",
-			"ForecastRelativeHumidity": 76.1,
+			"ForecastRelativeHumidity": 75.8,
 			"ForecastTemperature": 21.4,
-			"ForecastWindDirection": 128.0,
+			"ForecastWindDirection": 109.0,
 			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026121517",
-			"ForecastRelativeHumidity": 79.0,
-			"ForecastTemperature": 20.9,
+			"ForecastRelativeHumidity": 78.7,
+			"ForecastTemperature": 20.8,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 117.0,
-			"ForecastWindSpeed": 10.1
+			"ForecastWindDirection": 105.0,
+			"ForecastWindSpeed": 9.4
 		},
 		{
 			"ForecastHour": "2026121518",
-			"ForecastRelativeHumidity": 80.2,
-			"ForecastTemperature": 20.5,
-			"ForecastWindDirection": 118.0,
-			"ForecastWindSpeed": 9.0
+			"ForecastRelativeHumidity": 80.7,
+			"ForecastTemperature": 20.4,
+			"ForecastWindDirection": 109.0,
+			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121519",
-			"ForecastRelativeHumidity": 79.8,
-			"ForecastTemperature": 20.4,
-			"ForecastWindDirection": 110.0,
-			"ForecastWindSpeed": 7.9
+			"ForecastRelativeHumidity": 81.6,
+			"ForecastTemperature": 20.2,
+			"ForecastWindDirection": 96.0,
+			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121520",
-			"ForecastRelativeHumidity": 78.7,
-			"ForecastTemperature": 20.5,
+			"ForecastRelativeHumidity": 81.4,
+			"ForecastTemperature": 20.1,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 104.0,
+			"ForecastWindDirection": 95.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121521",
-			"ForecastRelativeHumidity": 79.3,
+			"ForecastRelativeHumidity": 81.5,
 			"ForecastTemperature": 20.3,
-			"ForecastWindDirection": 74.0,
+			"ForecastWindDirection": 77.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121522",
-			"ForecastRelativeHumidity": 79.4,
-			"ForecastTemperature": 20.1,
-			"ForecastWindDirection": 69.0,
-			"ForecastWindSpeed": 8.6
-		},
-		{
-			"ForecastHour": "2026121523",
-			"ForecastRelativeHumidity": 79.4,
-			"ForecastTemperature": 20.0,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 67.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121600",
-			"ForecastRelativeHumidity": 80.1,
-			"ForecastTemperature": 19.9,
-			"ForecastWindDirection": 54.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121601",
-			"ForecastRelativeHumidity": 79.9,
-			"ForecastTemperature": 19.8,
-			"ForecastWindDirection": 60.0,
+			"ForecastRelativeHumidity": 81.4,
+			"ForecastTemperature": 20.2,
+			"ForecastWindDirection": 68.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
-			"ForecastHour": "2026121602",
-			"ForecastRelativeHumidity": 80.4,
-			"ForecastTemperature": 19.8,
+			"ForecastHour": "2026121523",
+			"ForecastRelativeHumidity": 81.3,
+			"ForecastTemperature": 20.2,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 35.0,
-			"ForecastWindSpeed": 9.0
+			"ForecastWindDirection": 64.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121600",
+			"ForecastRelativeHumidity": 81.9,
+			"ForecastTemperature": 20.1,
+			"ForecastWindDirection": 53.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121601",
+			"ForecastRelativeHumidity": 81.8,
+			"ForecastTemperature": 20.1,
+			"ForecastWindDirection": 60.0,
+			"ForecastWindSpeed": 7.9
+		},
+		{
+			"ForecastHour": "2026121602",
+			"ForecastRelativeHumidity": 82.1,
+			"ForecastTemperature": 20.1,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 34.0,
+			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121603",
-			"ForecastRelativeHumidity": 78.0,
-			"ForecastTemperature": 19.7,
+			"ForecastRelativeHumidity": 80.0,
+			"ForecastTemperature": 20.1,
 			"ForecastWindDirection": 40.0,
 			"ForecastWindSpeed": 7.9
 		},
 		{
 			"ForecastHour": "2026121604",
-			"ForecastRelativeHumidity": 77.9,
-			"ForecastTemperature": 18.8,
+			"ForecastRelativeHumidity": 80.2,
+			"ForecastTemperature": 19.9,
 			"ForecastWindDirection": 34.0,
-			"ForecastWindSpeed": 8.6
+			"ForecastWindSpeed": 7.9
 		},
 		{
 			"ForecastHour": "2026121605",
-			"ForecastRelativeHumidity": 78.2,
-			"ForecastTemperature": 17.8,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 35.0,
-			"ForecastWindSpeed": 8.6
-		},
-		{
-			"ForecastHour": "2026121606",
-			"ForecastRelativeHumidity": 78.7,
-			"ForecastTemperature": 16.8,
-			"ForecastWindDirection": 28.0,
-			"ForecastWindSpeed": 8.3
-		},
-		{
-			"ForecastHour": "2026121607",
-			"ForecastRelativeHumidity": 78.7,
-			"ForecastTemperature": 16.8,
-			"ForecastWindDirection": 34.0,
-			"ForecastWindSpeed": 8.6
-		},
-		{
-			"ForecastHour": "2026121608",
-			"ForecastRelativeHumidity": 79.1,
-			"ForecastTemperature": 17.4,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 47.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121609",
-			"ForecastRelativeHumidity": 78.2,
-			"ForecastTemperature": 18.2,
-			"ForecastWindDirection": 39.0,
-			"ForecastWindSpeed": 9.4
-		},
-		{
-			"ForecastHour": "2026121610",
-			"ForecastRelativeHumidity": 78.3,
-			"ForecastTemperature": 19.0,
-			"ForecastWindDirection": 52.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121611",
-			"ForecastRelativeHumidity": 77.0,
-			"ForecastTemperature": 20.0,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 68.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121612",
-			"ForecastRelativeHumidity": 74.7,
-			"ForecastTemperature": 21.0,
-			"ForecastWindDirection": 77.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121613",
-			"ForecastRelativeHumidity": 75.3,
-			"ForecastTemperature": 21.6,
-			"ForecastWindDirection": 98.0,
-			"ForecastWindSpeed": 10.8
-		},
-		{
-			"ForecastHour": "2026121614",
-			"ForecastRelativeHumidity": 75.6,
-			"ForecastTemperature": 22.5,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 119.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121615",
-			"ForecastRelativeHumidity": 75.5,
-			"ForecastTemperature": 22.5,
-			"ForecastWindDirection": 126.0,
-			"ForecastWindSpeed": 10.8
-		},
-		{
-			"ForecastHour": "2026121616",
-			"ForecastRelativeHumidity": 76.4,
-			"ForecastTemperature": 22.2,
-			"ForecastWindDirection": 108.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121617",
-			"ForecastRelativeHumidity": 80.3,
-			"ForecastTemperature": 21.4,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 102.0,
-			"ForecastWindSpeed": 9.4
-		},
-		{
-			"ForecastHour": "2026121618",
-			"ForecastRelativeHumidity": 82.8,
-			"ForecastTemperature": 20.5,
-			"ForecastWindDirection": 104.0,
-			"ForecastWindSpeed": 8.6
-		},
-		{
-			"ForecastHour": "2026121619",
-			"ForecastRelativeHumidity": 83.6,
-			"ForecastTemperature": 20.2,
-			"ForecastWindDirection": 61.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121620",
-			"ForecastRelativeHumidity": 83.5,
-			"ForecastTemperature": 20.2,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 67.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121621",
-			"ForecastRelativeHumidity": 83.1,
-			"ForecastTemperature": 19.9,
-			"ForecastWindDirection": 35.0,
-			"ForecastWindSpeed": 7.2
-		},
-		{
-			"ForecastHour": "2026121622",
-			"ForecastRelativeHumidity": 82.3,
+			"ForecastRelativeHumidity": 80.9,
 			"ForecastTemperature": 19.6,
-			"ForecastWindDirection": 40.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
-			"ForecastHour": "2026121623",
-			"ForecastRelativeHumidity": 81.5,
-			"ForecastTemperature": 19.4,
 			"ForecastWeather": 60,
 			"ForecastWindDirection": 34.0,
 			"ForecastWindSpeed": 7.9
 		},
 		{
-			"ForecastHour": "2026121700",
-			"ForecastRelativeHumidity": 81.4,
-			"ForecastTemperature": 19.1,
-			"ForecastWindDirection": 34.0,
+			"ForecastHour": "2026121606",
+			"ForecastRelativeHumidity": 81.0,
+			"ForecastTemperature": 19.5,
+			"ForecastWindDirection": 26.0,
+			"ForecastWindSpeed": 7.9
+		},
+		{
+			"ForecastHour": "2026121607",
+			"ForecastRelativeHumidity": 81.2,
+			"ForecastTemperature": 19.4,
+			"ForecastWindDirection": 33.0,
+			"ForecastWindSpeed": 7.9
+		},
+		{
+			"ForecastHour": "2026121608",
+			"ForecastRelativeHumidity": 81.2,
+			"ForecastTemperature": 19.5,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 44.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
+			"ForecastHour": "2026121609",
+			"ForecastRelativeHumidity": 81.3,
+			"ForecastTemperature": 19.6,
+			"ForecastWindDirection": 36.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121610",
+			"ForecastRelativeHumidity": 81.1,
+			"ForecastTemperature": 19.9,
+			"ForecastWindDirection": 43.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121611",
+			"ForecastRelativeHumidity": 79.4,
+			"ForecastTemperature": 20.4,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 59.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121612",
+			"ForecastRelativeHumidity": 76.8,
+			"ForecastTemperature": 20.9,
+			"ForecastWindDirection": 53.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121613",
+			"ForecastRelativeHumidity": 77.0,
+			"ForecastTemperature": 21.0,
+			"ForecastWindDirection": 73.0,
+			"ForecastWindSpeed": 10.4
+		},
+		{
+			"ForecastHour": "2026121614",
+			"ForecastRelativeHumidity": 76.8,
+			"ForecastTemperature": 21.4,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 87.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121615",
+			"ForecastRelativeHumidity": 76.0,
+			"ForecastTemperature": 21.4,
+			"ForecastWindDirection": 107.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
+			"ForecastHour": "2026121616",
+			"ForecastRelativeHumidity": 76.4,
+			"ForecastTemperature": 21.3,
+			"ForecastWindDirection": 69.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121617",
+			"ForecastRelativeHumidity": 79.9,
+			"ForecastTemperature": 20.6,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 78.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121618",
+			"ForecastRelativeHumidity": 82.4,
+			"ForecastTemperature": 19.9,
+			"ForecastWindDirection": 86.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121619",
+			"ForecastRelativeHumidity": 83.2,
+			"ForecastTemperature": 19.5,
+			"ForecastWindDirection": 48.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
+			"ForecastHour": "2026121620",
+			"ForecastRelativeHumidity": 82.5,
+			"ForecastTemperature": 19.3,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 56.0,
+			"ForecastWindSpeed": 7.9
+		},
+		{
+			"ForecastHour": "2026121621",
+			"ForecastRelativeHumidity": 82.0,
+			"ForecastTemperature": 18.6,
+			"ForecastWindDirection": 36.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
+			"ForecastHour": "2026121622",
+			"ForecastRelativeHumidity": 80.9,
+			"ForecastTemperature": 17.7,
+			"ForecastWindDirection": 39.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
+			"ForecastHour": "2026121623",
+			"ForecastRelativeHumidity": 80.4,
+			"ForecastTemperature": 16.9,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 35.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
-			"ForecastHour": "2026121701",
+			"ForecastHour": "2026121700",
 			"ForecastRelativeHumidity": 80.2,
-			"ForecastTemperature": 19.0,
-			"ForecastWindDirection": 29.0,
-			"ForecastWindSpeed": 6.8
+			"ForecastTemperature": 16.7,
+			"ForecastWindDirection": 33.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121701",
+			"ForecastRelativeHumidity": 79.0,
+			"ForecastTemperature": 16.6,
+			"ForecastWindDirection": 28.0,
+			"ForecastWindSpeed": 7.2
 		},
 		{
 			"ForecastHour": "2026121702",
-			"ForecastRelativeHumidity": 80.2,
-			"ForecastTemperature": 18.8,
+			"ForecastRelativeHumidity": 79.4,
+			"ForecastTemperature": 16.4,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 21.0,
+			"ForecastWindDirection": 19.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121703",
-			"ForecastRelativeHumidity": 78.4,
-			"ForecastTemperature": 18.8,
-			"ForecastWindDirection": 23.0,
+			"ForecastRelativeHumidity": 78.2,
+			"ForecastTemperature": 16.3,
+			"ForecastWindDirection": 22.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121704",
-			"ForecastRelativeHumidity": 79.2,
-			"ForecastTemperature": 18.1,
+			"ForecastRelativeHumidity": 79.0,
+			"ForecastTemperature": 16.1,
 			"ForecastWindDirection": 20.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121705",
-			"ForecastRelativeHumidity": 79.4,
-			"ForecastTemperature": 17.3,
+			"ForecastRelativeHumidity": 79.5,
+			"ForecastTemperature": 15.8,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 23.0,
+			"ForecastWindDirection": 22.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121706",
-			"ForecastRelativeHumidity": 80.2,
-			"ForecastTemperature": 16.5,
-			"ForecastWindDirection": 15.0,
+			"ForecastRelativeHumidity": 80.8,
+			"ForecastTemperature": 15.7,
+			"ForecastWindDirection": 16.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121707",
-			"ForecastRelativeHumidity": 80.5,
-			"ForecastTemperature": 16.5,
-			"ForecastWindDirection": 20.0,
+			"ForecastRelativeHumidity": 81.3,
+			"ForecastTemperature": 15.8,
+			"ForecastWindDirection": 22.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121708",
-			"ForecastRelativeHumidity": 81.0,
-			"ForecastTemperature": 17.0,
+			"ForecastRelativeHumidity": 81.5,
+			"ForecastTemperature": 16.2,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 30.0,
+			"ForecastWindDirection": 31.0,
 			"ForecastWindSpeed": 9.0
 		},
 		{
 			"ForecastHour": "2026121709",
-			"ForecastRelativeHumidity": 79.7,
-			"ForecastTemperature": 17.8,
-			"ForecastWindDirection": 22.0,
+			"ForecastRelativeHumidity": 80.0,
+			"ForecastTemperature": 16.9,
+			"ForecastWindDirection": 24.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121710",
-			"ForecastRelativeHumidity": 79.1,
-			"ForecastTemperature": 18.7,
-			"ForecastWindDirection": 28.0,
-			"ForecastWindSpeed": 9.0
+			"ForecastRelativeHumidity": 78.8,
+			"ForecastTemperature": 17.9,
+			"ForecastWindDirection": 31.0,
+			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121711",
-			"ForecastRelativeHumidity": 77.3,
-			"ForecastTemperature": 19.8,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 32.0,
-			"ForecastWindSpeed": 9.4
+			"ForecastRelativeHumidity": 76.3,
+			"ForecastTemperature": 19.1,
+			"ForecastWeather": 52,
+			"ForecastWindDirection": 42.0,
+			"ForecastWindSpeed": 9.0
 		},
 		{
 			"ForecastHour": "2026121712",
-			"ForecastRelativeHumidity": 74.8,
-			"ForecastTemperature": 20.7,
-			"ForecastWindDirection": 40.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121713",
-			"ForecastRelativeHumidity": 75.3,
-			"ForecastTemperature": 21.2,
-			"ForecastWindDirection": 64.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121714",
-			"ForecastRelativeHumidity": 76.1,
-			"ForecastTemperature": 21.9,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 87.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121715",
-			"ForecastRelativeHumidity": 75.2,
-			"ForecastTemperature": 21.9,
-			"ForecastWindDirection": 96.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121716",
-			"ForecastRelativeHumidity": 75.3,
-			"ForecastTemperature": 21.9,
-			"ForecastWindDirection": 65.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121717",
-			"ForecastRelativeHumidity": 78.8,
-			"ForecastTemperature": 21.2,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 83.0,
+			"ForecastRelativeHumidity": 73.6,
+			"ForecastTemperature": 20.1,
+			"ForecastWindDirection": 43.0,
 			"ForecastWindSpeed": 9.4
 		},
 		{
+			"ForecastHour": "2026121713",
+			"ForecastRelativeHumidity": 73.8,
+			"ForecastTemperature": 20.7,
+			"ForecastWindDirection": 63.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
+			"ForecastHour": "2026121714",
+			"ForecastRelativeHumidity": 74.0,
+			"ForecastTemperature": 21.4,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 87.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121715",
+			"ForecastRelativeHumidity": 73.7,
+			"ForecastTemperature": 21.6,
+			"ForecastWindDirection": 114.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121716",
+			"ForecastRelativeHumidity": 74.3,
+			"ForecastTemperature": 21.5,
+			"ForecastWindDirection": 82.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121717",
+			"ForecastRelativeHumidity": 77.9,
+			"ForecastTemperature": 21.1,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 88.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
 			"ForecastHour": "2026121718",
-			"ForecastRelativeHumidity": 80.8,
-			"ForecastTemperature": 20.6,
-			"ForecastWindDirection": 96.0,
+			"ForecastRelativeHumidity": 80.0,
+			"ForecastTemperature": 20.8,
+			"ForecastWindDirection": 97.0,
 			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026121719",
-			"ForecastRelativeHumidity": 81.2,
-			"ForecastTemperature": 20.3,
-			"ForecastWindDirection": 43.0,
+			"ForecastRelativeHumidity": 80.6,
+			"ForecastTemperature": 20.8,
+			"ForecastWindDirection": 66.0,
 			"ForecastWindSpeed": 7.2
 		},
 		{
 			"ForecastHour": "2026121720",
-			"ForecastRelativeHumidity": 80.9,
-			"ForecastTemperature": 20.2,
+			"ForecastRelativeHumidity": 80.2,
+			"ForecastTemperature": 20.7,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 65.0,
+			"ForecastWindDirection": 74.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121721",
-			"ForecastRelativeHumidity": 81.5,
-			"ForecastTemperature": 19.9,
-			"ForecastWindDirection": 19.0,
-			"ForecastWindSpeed": 7.2
+			"ForecastRelativeHumidity": 80.0,
+			"ForecastTemperature": 20.9,
+			"ForecastWindDirection": 43.0,
+			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121722",
-			"ForecastRelativeHumidity": 81.6,
-			"ForecastTemperature": 19.6,
-			"ForecastWindDirection": 35.0,
-			"ForecastWindSpeed": 7.2
+			"ForecastRelativeHumidity": 79.9,
+			"ForecastTemperature": 20.7,
+			"ForecastWindDirection": 48.0,
+			"ForecastWindSpeed": 6.8
 		},
 		{
 			"ForecastHour": "2026121723",
-			"ForecastRelativeHumidity": 81.8,
-			"ForecastTemperature": 19.4,
+			"ForecastRelativeHumidity": 79.7,
+			"ForecastTemperature": 20.6,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 32.0,
-			"ForecastWindSpeed": 7.9
-		},
-		{
-			"ForecastHour": "2026121800",
-			"ForecastRelativeHumidity": 82.4,
-			"ForecastTemperature": 19.2,
-			"ForecastWindDirection": 30.0,
-			"ForecastWindSpeed": 8.3
-		},
-		{
-			"ForecastHour": "2026121801",
-			"ForecastRelativeHumidity": 81.9,
-			"ForecastTemperature": 19.1,
-			"ForecastWindDirection": 22.0,
-			"ForecastWindSpeed": 6.8
-		},
-		{
-			"ForecastHour": "2026121802",
-			"ForecastRelativeHumidity": 82.2,
-			"ForecastTemperature": 19.0,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 18.0,
+			"ForecastWindDirection": 42.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
-			"ForecastHour": "2026121803",
+			"ForecastHour": "2026121800",
+			"ForecastRelativeHumidity": 80.4,
+			"ForecastTemperature": 20.4,
+			"ForecastWindDirection": 38.0,
+			"ForecastWindSpeed": 7.9
+		},
+		{
+			"ForecastHour": "2026121801",
 			"ForecastRelativeHumidity": 80.3,
-			"ForecastTemperature": 18.9,
-			"ForecastWindDirection": 21.0,
-			"ForecastWindSpeed": 6.8
+			"ForecastTemperature": 20.3,
+			"ForecastWindDirection": 31.0,
+			"ForecastWindSpeed": 6.5
+		},
+		{
+			"ForecastHour": "2026121802",
+			"ForecastRelativeHumidity": 80.9,
+			"ForecastTemperature": 20.2,
+			"ForecastWeather": 721,
+			"ForecastWindDirection": 22.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121803",
+			"ForecastRelativeHumidity": 79.1,
+			"ForecastTemperature": 20.1,
+			"ForecastWindDirection": 25.0,
+			"ForecastWindSpeed": 6.5
 		},
 		{
 			"ForecastHour": "2026121804",
-			"ForecastRelativeHumidity": 80.5,
-			"ForecastTemperature": 18.2,
-			"ForecastWindDirection": 20.0,
-			"ForecastWindSpeed": 6.8
+			"ForecastRelativeHumidity": 79.8,
+			"ForecastTemperature": 19.0,
+			"ForecastWindDirection": 22.0,
+			"ForecastWindSpeed": 6.5
 		},
 		{
 			"ForecastHour": "2026121805",
-			"ForecastRelativeHumidity": 80.7,
-			"ForecastTemperature": 17.4,
-			"ForecastWeather": 60,
+			"ForecastRelativeHumidity": 80.6,
+			"ForecastTemperature": 17.8,
+			"ForecastWeather": 721,
+			"ForecastWindDirection": 24.0,
+			"ForecastWindSpeed": 6.5
+		},
+		{
+			"ForecastHour": "2026121806",
+			"ForecastRelativeHumidity": 81.7,
+			"ForecastTemperature": 16.7,
+			"ForecastWindDirection": 17.0,
+			"ForecastWindSpeed": 6.8
+		},
+		{
+			"ForecastHour": "2026121807",
+			"ForecastRelativeHumidity": 82.0,
+			"ForecastTemperature": 16.7,
 			"ForecastWindDirection": 23.0,
 			"ForecastWindSpeed": 6.8
 		},
 		{
-			"ForecastHour": "2026121806",
-			"ForecastRelativeHumidity": 81.5,
-			"ForecastTemperature": 16.7,
-			"ForecastWindDirection": 16.0,
-			"ForecastWindSpeed": 7.2
-		},
-		{
-			"ForecastHour": "2026121807",
-			"ForecastRelativeHumidity": 81.9,
-			"ForecastTemperature": 16.7,
-			"ForecastWindDirection": 24.0,
-			"ForecastWindSpeed": 7.6
-		},
-		{
 			"ForecastHour": "2026121808",
-			"ForecastRelativeHumidity": 82.5,
+			"ForecastRelativeHumidity": 82.8,
 			"ForecastTemperature": 17.3,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 36.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121809",
-			"ForecastRelativeHumidity": 80.9,
-			"ForecastTemperature": 18.1,
-			"ForecastWindDirection": 28.0,
+			"ForecastWeather": 52,
+			"ForecastWindDirection": 33.0,
 			"ForecastWindSpeed": 8.6
 		},
 		{
+			"ForecastHour": "2026121809",
+			"ForecastRelativeHumidity": 82.1,
+			"ForecastTemperature": 17.9,
+			"ForecastWindDirection": 26.0,
+			"ForecastWindSpeed": 8.3
+		},
+		{
 			"ForecastHour": "2026121810",
-			"ForecastRelativeHumidity": 80.2,
-			"ForecastTemperature": 18.9,
-			"ForecastWindDirection": 40.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121811",
-			"ForecastRelativeHumidity": 77.9,
-			"ForecastTemperature": 19.9,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 52.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121812",
-			"ForecastRelativeHumidity": 75.1,
-			"ForecastTemperature": 21.0,
-			"ForecastWindDirection": 63.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121813",
-			"ForecastRelativeHumidity": 75.7,
-			"ForecastTemperature": 21.5,
-			"ForecastWindDirection": 96.0,
-			"ForecastWindSpeed": 11.2
-		},
-		{
-			"ForecastHour": "2026121814",
-			"ForecastRelativeHumidity": 76.0,
-			"ForecastTemperature": 22.2,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 141.0,
-			"ForecastWindSpeed": 10.4
-		},
-		{
-			"ForecastHour": "2026121815",
-			"ForecastRelativeHumidity": 75.4,
-			"ForecastTemperature": 22.2,
-			"ForecastWindDirection": 143.0,
-			"ForecastWindSpeed": 11.2
-		},
-		{
-			"ForecastHour": "2026121816",
-			"ForecastRelativeHumidity": 75.7,
-			"ForecastTemperature": 21.8,
-			"ForecastWindDirection": 128.0,
-			"ForecastWindSpeed": 10.1
-		},
-		{
-			"ForecastHour": "2026121817",
-			"ForecastRelativeHumidity": 78.6,
-			"ForecastTemperature": 20.7,
-			"ForecastWeather": 60,
-			"ForecastWindDirection": 119.0,
-			"ForecastWindSpeed": 9.7
-		},
-		{
-			"ForecastHour": "2026121818",
-			"ForecastRelativeHumidity": 80.3,
-			"ForecastTemperature": 19.7,
-			"ForecastWindDirection": 117.0,
+			"ForecastRelativeHumidity": 81.8,
+			"ForecastTemperature": 18.6,
+			"ForecastWindDirection": 36.0,
 			"ForecastWindSpeed": 9.0
 		},
 		{
-			"ForecastHour": "2026121819",
-			"ForecastRelativeHumidity": 80.6,
-			"ForecastTemperature": 19.4,
-			"ForecastWindDirection": 101.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastHour": "2026121811",
+			"ForecastRelativeHumidity": 80.2,
+			"ForecastTemperature": 19.5,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 53.0,
+			"ForecastWindSpeed": 9.4
 		},
 		{
-			"ForecastHour": "2026121820",
-			"ForecastRelativeHumidity": 80.0,
-			"ForecastTemperature": 19.4,
+			"ForecastHour": "2026121812",
+			"ForecastRelativeHumidity": 77.9,
+			"ForecastTemperature": 20.3,
+			"ForecastWindDirection": 52.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
+			"ForecastHour": "2026121813",
+			"ForecastRelativeHumidity": 78.5,
+			"ForecastTemperature": 20.8,
+			"ForecastWindDirection": 80.0,
+			"ForecastWindSpeed": 10.8
+		},
+		{
+			"ForecastHour": "2026121814",
+			"ForecastRelativeHumidity": 79.4,
+			"ForecastTemperature": 21.5,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 94.0,
+			"ForecastWindDirection": 109.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121815",
+			"ForecastRelativeHumidity": 78.3,
+			"ForecastTemperature": 22.0,
+			"ForecastWindDirection": 136.0,
+			"ForecastWindSpeed": 10.4
+		},
+		{
+			"ForecastHour": "2026121816",
+			"ForecastRelativeHumidity": 78.5,
+			"ForecastTemperature": 22.5,
+			"ForecastWindDirection": 108.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121817",
+			"ForecastRelativeHumidity": 81.4,
+			"ForecastTemperature": 21.9,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 104.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121818",
+			"ForecastRelativeHumidity": 83.0,
+			"ForecastTemperature": 20.9,
+			"ForecastWindDirection": 106.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121819",
+			"ForecastRelativeHumidity": 83.1,
+			"ForecastTemperature": 20.2,
+			"ForecastWindDirection": 76.0,
 			"ForecastWindSpeed": 7.9
 		},
 		{
+			"ForecastHour": "2026121820",
+			"ForecastRelativeHumidity": 82.2,
+			"ForecastTemperature": 19.7,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 82.0,
+			"ForecastWindSpeed": 8.3
+		},
+		{
 			"ForecastHour": "2026121821",
-			"ForecastRelativeHumidity": 80.7,
-			"ForecastTemperature": 19.2,
-			"ForecastWindDirection": 53.0,
+			"ForecastRelativeHumidity": 82.5,
+			"ForecastTemperature": 20.4,
+			"ForecastWindDirection": 52.0,
 			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121822",
-			"ForecastRelativeHumidity": 80.6,
-			"ForecastTemperature": 19.0,
-			"ForecastWindDirection": 54.0,
-			"ForecastWindSpeed": 7.6
+			"ForecastRelativeHumidity": 82.9,
+			"ForecastTemperature": 20.7,
+			"ForecastWindDirection": 55.0,
+			"ForecastWindSpeed": 7.9
 		},
 		{
 			"ForecastHour": "2026121823",
-			"ForecastRelativeHumidity": 80.8,
-			"ForecastTemperature": 18.9,
+			"ForecastRelativeHumidity": 83.4,
+			"ForecastTemperature": 21.1,
 			"ForecastWeather": 60,
-			"ForecastWindDirection": 50.0,
-			"ForecastWindSpeed": 8.3
+			"ForecastWindDirection": 53.0,
+			"ForecastWindSpeed": 8.6
 		},
 		{
 			"ForecastHour": "2026121900",
-			"ForecastRelativeHumidity": 81.5,
-			"ForecastTemperature": 18.8,
-			"ForecastWindDirection": 39.0,
-			"ForecastWindSpeed": 8.3
+			"ForecastRelativeHumidity": 83.9,
+			"ForecastTemperature": 20.9,
+			"ForecastWindDirection": 47.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121901",
+			"ForecastRelativeHumidity": 83.7,
+			"ForecastTemperature": 20.8,
+			"ForecastWindDirection": 48.0,
+			"ForecastWindSpeed": 7.6
 		},
 		{
 			"ForecastHour": "2026121902",
+			"ForecastRelativeHumidity": 84.2,
+			"ForecastTemperature": 20.5,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 31.0,
+			"ForecastWindSpeed": 7.9
+		},
+		{
+			"ForecastHour": "2026121903",
+			"ForecastRelativeHumidity": 82.1,
+			"ForecastTemperature": 20.4,
+			"ForecastWindDirection": 35.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121904",
+			"ForecastRelativeHumidity": 82.7,
+			"ForecastTemperature": 20.0,
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121905",
+			"ForecastRelativeHumidity": 82.9,
+			"ForecastTemperature": 19.7,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121906",
+			"ForecastRelativeHumidity": 83.5,
+			"ForecastTemperature": 19.4,
+			"ForecastWindDirection": 24.0,
+			"ForecastWindSpeed": 7.2
+		},
+		{
+			"ForecastHour": "2026121907",
+			"ForecastRelativeHumidity": 83.7,
+			"ForecastTemperature": 19.2,
+			"ForecastWindDirection": 31.0,
+			"ForecastWindSpeed": 7.6
+		},
+		{
+			"ForecastHour": "2026121908",
+			"ForecastRelativeHumidity": 83.7,
+			"ForecastTemperature": 19.3,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 42.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121909",
+			"ForecastRelativeHumidity": 83.0,
+			"ForecastTemperature": 19.2,
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121910",
+			"ForecastRelativeHumidity": 83.2,
+			"ForecastTemperature": 19.1,
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121911",
+			"ForecastRelativeHumidity": 82.3,
+			"ForecastTemperature": 19.1,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 24.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121912",
+			"ForecastRelativeHumidity": 80.4,
+			"ForecastTemperature": 19.2,
+			"ForecastWindDirection": 21.0,
+			"ForecastWindSpeed": 10.1
+		},
+		{
+			"ForecastHour": "2026121913",
+			"ForecastRelativeHumidity": 82.2,
+			"ForecastTemperature": 18.8,
+			"ForecastWindDirection": 44.0,
+			"ForecastWindSpeed": 11.2
+		},
+		{
+			"ForecastHour": "2026121914",
+			"ForecastRelativeHumidity": 84.0,
+			"ForecastTemperature": 18.6,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 96.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121915",
+			"ForecastRelativeHumidity": 82.2,
+			"ForecastTemperature": 18.5,
+			"ForecastWindDirection": 118.0,
+			"ForecastWindSpeed": 10.4
+		},
+		{
+			"ForecastHour": "2026121916",
+			"ForecastRelativeHumidity": 81.3,
+			"ForecastTemperature": 18.2,
+			"ForecastWindDirection": 59.0,
+			"ForecastWindSpeed": 10.4
+		},
+		{
+			"ForecastHour": "2026121917",
+			"ForecastRelativeHumidity": 82.9,
+			"ForecastTemperature": 17.5,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 71.0,
+			"ForecastWindSpeed": 9.7
+		},
+		{
+			"ForecastHour": "2026121918",
+			"ForecastRelativeHumidity": 83.7,
+			"ForecastTemperature": 16.8,
+			"ForecastWindDirection": 86.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026121919",
+			"ForecastRelativeHumidity": 83.2,
+			"ForecastTemperature": 16.4,
+			"ForecastWindDirection": 32.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121920",
+			"ForecastRelativeHumidity": 81.7,
+			"ForecastTemperature": 16.1,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 49.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026121921",
+			"ForecastRelativeHumidity": 81.4,
+			"ForecastTemperature": 15.7,
+			"ForecastWindDirection": 15.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121922",
+			"ForecastRelativeHumidity": 81.2,
+			"ForecastTemperature": 15.2,
+			"ForecastWindDirection": 30.0,
+			"ForecastWindSpeed": 8.6
+		},
+		{
+			"ForecastHour": "2026121923",
+			"ForecastRelativeHumidity": 81.6,
+			"ForecastTemperature": 14.9,
+			"ForecastWeather": 60,
+			"ForecastWindDirection": 24.0,
+			"ForecastWindSpeed": 9.0
+		},
+		{
+			"ForecastHour": "2026122000",
+			"ForecastRelativeHumidity": 82.8,
+			"ForecastTemperature": 14.6,
+			"ForecastWindDirection": 26.0,
+			"ForecastWindSpeed": 9.4
+		},
+		{
+			"ForecastHour": "2026122002",
 			"ForecastWeather": 60
 		}
 	]
