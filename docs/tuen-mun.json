@@ -1,5 +1,5 @@
 {
-	"LastModified": 20261220003206,
+	"LastModified": 20261220043210,
 	"StationCode": "TUN",
 	"Latitude": 22.386,
 	"Longitude": 113.964,
@@ -10,7 +10,7 @@
 			"ForecastChanceOfRain": "20%",
 			"ForecastDailyWeather": 51,
 			"ForecastMaximumTemperature": 14.9,
-			"ForecastMinimumTemperature": 8.4
+			"ForecastMinimumTemperature": 7.3
 		},
 		{
 			"ForecastDate": "20261221",
@@ -86,91 +86,91 @@
 		},
 		{
 			"ForecastHour": "2026122001",
-			"ForecastRelativeHumidity": 79.6,
-			"ForecastTemperature": 11.0,
-			"ForecastWindDirection": 8.0,
-			"ForecastWindSpeed": 13.3
+			"ForecastRelativeHumidity": 88.0,
+			"ForecastTemperature": 10.4,
+			"ForecastWindDirection": 355.0,
+			"ForecastWindSpeed": 14.4
 		},
 		{
 			"ForecastHour": "2026122002",
-			"ForecastRelativeHumidity": 78.1,
-			"ForecastTemperature": 11.0,
+			"ForecastRelativeHumidity": 87.0,
+			"ForecastTemperature": 9.9,
 			"ForecastWeather": 62,
-			"ForecastWindDirection": 5.0,
-			"ForecastWindSpeed": 13.0
+			"ForecastWindDirection": 360.0,
+			"ForecastWindSpeed": 15.5
 		},
 		{
 			"ForecastHour": "2026122003",
-			"ForecastRelativeHumidity": 76.0,
-			"ForecastTemperature": 10.9,
-			"ForecastWindDirection": 4.0,
-			"ForecastWindSpeed": 13.0
+			"ForecastRelativeHumidity": 78.0,
+			"ForecastTemperature": 10.1,
+			"ForecastWindDirection": 353.0,
+			"ForecastWindSpeed": 13.3
 		},
 		{
 			"ForecastHour": "2026122004",
-			"ForecastRelativeHumidity": 75.7,
-			"ForecastTemperature": 10.8,
-			"ForecastWindDirection": 13.0,
-			"ForecastWindSpeed": 15.8
+			"ForecastRelativeHumidity": 94.0,
+			"ForecastTemperature": 8.7,
+			"ForecastWindDirection": 355.0,
+			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026122005",
-			"ForecastRelativeHumidity": 73.8,
-			"ForecastTemperature": 10.7,
+			"ForecastRelativeHumidity": 92.1,
+			"ForecastTemperature": 8.6,
 			"ForecastWeather": 60,
 			"ForecastWindDirection": 15.0,
-			"ForecastWindSpeed": 15.8
+			"ForecastWindSpeed": 8.3
 		},
 		{
 			"ForecastHour": "2026122006",
-			"ForecastRelativeHumidity": 72.7,
-			"ForecastTemperature": 10.1,
+			"ForecastRelativeHumidity": 88.7,
+			"ForecastTemperature": 8.2,
 			"ForecastWindDirection": 11.0,
-			"ForecastWindSpeed": 16.2
+			"ForecastWindSpeed": 9.4
 		},
 		{
 			"ForecastHour": "2026122007",
-			"ForecastRelativeHumidity": 72.4,
-			"ForecastTemperature": 9.4,
+			"ForecastRelativeHumidity": 86.1,
+			"ForecastTemperature": 7.8,
 			"ForecastWindDirection": 12.0,
-			"ForecastWindSpeed": 16.6
+			"ForecastWindSpeed": 10.8
 		},
 		{
 			"ForecastHour": "2026122008",
-			"ForecastRelativeHumidity": 73.5,
-			"ForecastTemperature": 8.6,
+			"ForecastRelativeHumidity": 84.9,
+			"ForecastTemperature": 7.3,
 			"ForecastWeather": 52,
 			"ForecastWindDirection": 14.0,
-			"ForecastWindSpeed": 16.2
+			"ForecastWindSpeed": 11.5
 		},
 		{
 			"ForecastHour": "2026122009",
-			"ForecastRelativeHumidity": 73.3,
-			"ForecastTemperature": 8.4,
+			"ForecastRelativeHumidity": 82.4,
+			"ForecastTemperature": 7.3,
 			"ForecastWindDirection": 10.0,
-			"ForecastWindSpeed": 14.8
+			"ForecastWindSpeed": 10.8
 		},
 		{
 			"ForecastHour": "2026122010",
-			"ForecastRelativeHumidity": 73.2,
-			"ForecastTemperature": 9.1,
+			"ForecastRelativeHumidity": 80.1,
+			"ForecastTemperature": 8.2,
 			"ForecastWindDirection": 9.0,
-			"ForecastWindSpeed": 13.0
+			"ForecastWindSpeed": 10.1
 		},
 		{
 			"ForecastHour": "2026122011",
-			"ForecastRelativeHumidity": 70.7,
-			"ForecastTemperature": 10.0,
+			"ForecastRelativeHumidity": 75.2,
+			"ForecastTemperature": 9.5,
 			"ForecastWeather": 52,
 			"ForecastWindDirection": 12.0,
-			"ForecastWindSpeed": 13.0
+			"ForecastWindSpeed": 11.2
 		},
 		{
 			"ForecastHour": "2026122012",
-			"ForecastRelativeHumidity": 67.5,
-			"ForecastTemperature": 11.4,
+			"ForecastRelativeHumidity": 69.8,
+			"ForecastTemperature": 11.1,
 			"ForecastWindDirection": 6.0,
-			"ForecastWindSpeed": 11.9
+			"ForecastWindSpeed": 10.8
 		},
 		{
 			"ForecastHour": "2026122013",
